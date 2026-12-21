@@ -1,0 +1,10 @@
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0
+mlx==0.33.0
+mlx-metal==0.33.0
+glcontext==3.3.0
+glfw==2.11.1
+moderngl==5.13.0

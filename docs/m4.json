@@ -1,0 +1,23 @@
+{
+  "device": "Apple M4",
+  "input": "footage/40772168.mp4",
+  "output": [
+    1920,
+    1080
+  ],
+  "input_fps": 25.0,
+  "measured_frames": 660,
+  "throughput_fps": 28.093190796299343,
+  "warm_fps": 28.266903398636536,
+  "steady_ms_median_p95": [
+    35.55074997711927,
+    40.46925036236643
+  ],
+  "counts_min_median_max": [
+    91,
+    97,
+    100
+  ],
+  "frames_at_100": 33,
+  "method": "Local file decode, pipelined detection, optical flow, batched head and eye inference, OpenGL overlays with glFinish. Excludes startup, display vsync, export and disk recording. Warm statistics omit 15 frames."
+}

@@ -1,0 +1,11 @@
+.venv/
+.venv*/
+*.py[cod]
+__pycache__/
+.ruff_cache/
+.DS_Store
+footage/
+models/
+cache/
+dist/
+.env*
